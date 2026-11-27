@@ -19,7 +19,7 @@ const create = async (data) => {
 };
 
 const update = async (id, data) => {
-    const { nama_pelanggan, paket_utama, item_tambahan, berat_kg, total_harga, alamat_jemput, koordinat_lokasi, status } = data;
+    const { nama_pelanggan, paket_utama, item_tambahan, berat_kg, total_harga, alamat_jemput, koordinat_lokasi, status = 'Menunggu' } = data;
     const result = await pool.query(
         'UPDATE pesanan SET nama_pelanggan = $1, paket_utama = $2, item_tambahan = $3, berat_kg = $4, total_harga = $5, alamat_jemput = $6, koordinat_lokasi = $7, status = $8 WHERE id = $9 RETURNING *',
         [nama_pelanggan, paket_utama, item_tambahan, berat_kg, total_harga, alamat_jemput, koordinat_lokasi, status, id]

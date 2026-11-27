@@ -14,6 +14,10 @@ app.set('views', './views');
 app.use(logger);
 app.use('/', routes);
 
-app.listen(PORT, () => {
-    console.log(`Server jalan di http://localhost:${PORT}`);
-});
+if (require.main === module) {
+    app.listen(PORT, () => {
+        console.log(`Server jalan di http://localhost:${PORT}`);
+    });
+}
+
+module.exports = app;
