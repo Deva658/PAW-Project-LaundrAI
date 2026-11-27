@@ -127,3 +127,10 @@
 - [2026-11-27T15:27:35.396Z] PUT /api/pesanan/1 - 200
 - [2026-11-27T15:27:35.402Z] DELETE /api/pesanan/1 - 200
 - [2026-11-27T15:27:35.403Z] POST /api/chat - 200
+- [2026-11-27T15:28:24.066Z] GET /api/pesanan - 200
+- [2026-11-27T15:28:24.083Z] GET /api/pesanan/999 - 404
+- [2026-11-27T15:28:24.080Z] POST /api/chat - 400
+- [2026-11-27T15:28:24.095Z] POST /api/chat - 200
+- [2026-11-27T15:28:24.100Z] POST /api/pesanan - 201
+- [2026-11-27T15:28:24.105Z] PUT /api/pesanan/1 - 200
+- [2026-11-27T15:28:24.109Z] DELETE /api/pesanan/1 - 200
