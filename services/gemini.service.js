@@ -41,7 +41,7 @@ const getChatResponse = async (userMessage) => {
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
-                model: "inclusionai/ling-3.2-flash:free",
+                model: "openrouter/free",
                 messages: [
                     { role: "system", content: systemPrompt },
                     { role: "user", content: userMessage }
