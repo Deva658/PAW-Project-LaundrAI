@@ -28,6 +28,7 @@ Pengujian dilakukan melalui antarmuka widget **CS LaundrAI (AI)** terhadap katal
   ![Input Ambigu](./screenshots-week13/input-ambigu.png)
 * **Input di Luar Konteks & Bypass Guardrail:**
   ![Input di Luar Konteks](./screenshots-week13/input-out-of-context.png)
+  ![Input di Luar Bypass Guardrail](./screenshots-week13/input-out-of-context-1.png)
 
 ## 3. Latency dan error handling
 
@@ -63,6 +64,7 @@ Jumlah pemanggilan: 3. Prompt sama (`"Berapa harga paket cuci kilat per kg?"`). 
 | Pemanggilan | Provider | prompt_tokens / promptTokenCount | completion_tokens / candidatesTokenCount | Total |
 |---|---|---|---|---|
 | 1–5 | OpenRouter (`openrouter/free`) | Tidak dicatat (pengujian dilakukan melalui metrik jaringan DevTools) | Tidak dicatat | Tidak tersedia |
+![Konsistensi](./screenshots-week13/konsistensi-prompt.png)
 
 ## 6. Analisis kualitas
 
