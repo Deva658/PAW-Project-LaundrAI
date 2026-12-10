@@ -58,13 +58,13 @@ Pesan error kunci kosong / kuota habis (OpenAI / OpenRouter): `Error: Gagal meng
 ## 4. Konsistensi
 
 Jumlah pemanggilan: 3. Prompt sama (`"Berapa harga paket cuci kilat per kg?"`). Bagian wajib yang muncul di setiap pemanggilan: **Nama layanan (`Paket Cuci Kilat`) dan nominal tarif (`Rp 8.000 per kg`) disertai sapaan ramah khas CS LaundrAI** (variasi ringan hanya muncul pada kalimat penutup karena sifat generatif model, tanpa mengubah akurasi harga).
+![Konsistensi](./screenshots-week13/konsistensi-prompt.png)
 
 ## 5. Token dan API (hanya provider nyata)
 
 | Pemanggilan | Provider | prompt_tokens / promptTokenCount | completion_tokens / candidatesTokenCount | Total |
 |---|---|---|---|---|
 | 1–5 | OpenRouter (`openrouter/free`) | Tidak dicatat (pengujian dilakukan melalui metrik jaringan DevTools) | Tidak dicatat | Tidak tersedia |
-![Konsistensi](./screenshots-week13/konsistensi-prompt.png)
 
 ## 6. Analisis kualitas
 
