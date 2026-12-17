@@ -1,4 +1,5 @@
 const pesananModel = require('../models/pesananModel');
+const { sendOrderNotification } = require('../services/telegram.service');
 
 // Helper sanitasi teks: memangkas spasi berlebih dan menghapus tag HTML
 const sanitizeText = (text) => {
@@ -72,6 +73,7 @@ const createPesanan = async (req, res) => {
         };
 
         const newPesanan = await pesananModel.create(sanitizedData);
+        await sendOrderNotification(newPesanan);
         res.status(201).json({ sukses: true, pesan: "Pesanan berhasil ditambahkan", data: newPesanan });
     } catch (err) {
         res.status(500).json({ sukses: false, pesan: err.message });
